@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hazel · Household Profile</title>
+    <meta
+      name="description"
+      content="Hazel financial advisor app — Household Profile page prototype."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="app-header" aria-label="Hazel header">
+      <div class="app-topbar">
+        <div class="brand">
+          <div class="brand__mark" aria-hidden="true">H</div>
+          <div class="brand__text">
+            <div class="brand__name">Hazel</div>
+            <div class="brand__sub">Financial advisor workspace</div>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="btn btn--ghost" type="button" id="btnToggleTimeline">
+            <span class="btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M7 4h14M7 12h14M7 20h14M3 4h.01M3 12h.01M3 20h.01"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            Activity Timeline
+          </button>
+          <button class="btn btn--primary" type="button">
+            <span class="btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 6v12M6 12h12"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            New
+          </button>
+        </div>
+      </div>
+
+      <div class="household-sticky">
+        <div class="household-identity">
+          <div class="title-row">
+            <div class="household-title">
+              <h1 id="householdName">The Chen–Patel Household</h1>
+              <div class="household-meta">
+                <span class="pill pill--neutral" id="householdId"
+                  >HH-4821</span
+                >
+                <span class="dot" aria-hidden="true"></span>
+                <span class="muted"
+                  >Primary advisor: <strong>Riley S.</strong></span
+                >
+              </div>
+            </div>
+
+            <div class="quick-actions" aria-label="Quick actions">
+              <button class="btn btn--soft" type="button">
+                <span class="btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M7 17h10M7 12h10M7 7h6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M5 21h14a2 2 0 0 0 2-2V7.5a2 2 0 0 0-.586-1.414l-3.5-3.5A2 2 0 0 0 15.5 2H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2Z"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                Add Note
+              </button>
+              <button class="btn btn--soft" type="button">
+                <span class="btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M9 11l3 3L22 4"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                Create Task
+              </button>
+              <button class="btn btn--soft" type="button">
+                <span class="btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M4 6h16v12H4z"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M4 7l8 6 8-6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                Email
+              </button>
+              <button class="btn btn--soft" type="button">
+                <span class="btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M8 7V3m8 4V3M5 11h14M6 21h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2Z"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                Schedule Meeting
+              </button>
+              <button class="btn btn--outline" type="button">
+                <span class="btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M8.5 12a3.5 3.5 0 1 0 7 0 3.5 3.5 0 0 0-7 0Z"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                Create Loop Instruction
+              </button>
+            </div>
+          </div>
+
+          <div class="identity-grid">
+            <section class="members" aria-label="Household members">
+              <div class="section-label">Members</div>
+              <div class="avatar-row" id="membersRow"></div>
+            </section>
+
+            <section class="metric" aria-label="Assets under management">
+              <div class="section-label">AUM</div>
+              <div class="metric__value" id="aumValue">$4.82M</div>
+              <div class="metric__hint muted">Managed + held-away</div>
+            </section>
+
+            <section class="metric" aria-label="Last contact">
+              <div class="section-label">Last contact</div>
+              <div class="metric__value" id="lastContact">Nov 22</div>
+              <div class="metric__hint muted">Email thread + note</div>
+            </section>
+
+            <section class="metric" aria-label="Next meeting">
+              <div class="section-label">Next meeting</div>
+              <div class="metric__value" id="nextMeeting">Jan 12</div>
+              <div class="metric__hint muted">Annual plan review</div>
+            </section>
+
+            <section class="metric" aria-label="Household health status">
+              <div class="section-label">Health</div>
+              <div class="health-row">
+                <span class="badge badge--good" id="healthStatus"
+                  >On Track</span
+                >
+                <span class="muted" id="healthDetail"
+                  >Low churn risk · High engagement</span
+                >
+              </div>
+              <div class="metric__hint muted">
+                Based on meetings, emails, tasks, and sentiment
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="page">
+      <div class="page-shell" id="shell">
+        <section class="main-pane" aria-label="Main content">
+          <nav class="tabs" aria-label="Household tabs">
+            <button class="tab is-active" data-tab="summary" type="button">
+              Summary
+            </button>
+            <button class="tab" data-tab="meetings" type="button">
+              Meetings
+            </button>
+            <button class="tab" data-tab="emails" type="button">Emails</button>
+            <button class="tab" data-tab="tasks" type="button">Tasks</button>
+            <button class="tab" data-tab="notes" type="button">Notes</button>
+            <button class="tab" data-tab="loop" type="button">Loop</button>
+          </nav>
+
+          <!-- SUMMARY -->
+          <section class="tab-panel is-active" id="tab-summary">
+            <div class="panel-header">
+              <div>
+                <h2>Household Summary</h2>
+                <p class="muted">
+                  Human-in-the-loop AI: you control the prompt, can review
+                  sources per card, and see when it was last generated.
+                </p>
+              </div>
+              <div class="panel-actions">
+                <div class="kv">
+                  <div class="kv__k">Last generated</div>
+                  <div class="kv__v" id="summaryLastGenerated">—</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card__header">
+                <div class="card__title">Prompt</div>
+                <div class="card__meta muted">
+                  Tip: mention what you want emphasized (tax, liquidity, estate,
+                  onboarding).
+                </div>
+              </div>
+              <div class="card__body">
+                <label class="field">
+                  <span class="field__label">Summary prompt</span>
+                  <textarea
+                    class="textarea"
+                    id="summaryPrompt"
+                    rows="4"
+                    placeholder="Create a concise household brief for an advisor meeting. Include relationship context, recent highlights, risks/opportunities, open items, and recommended next steps. Cite sources (email, meeting, note, task) in each card."
+                  ></textarea>
+                </label>
+                <div class="row row--between">
+                  <div class="muted small" id="summaryCoverage">
+                    Coverage: —
+                  </div>
+                  <button class="btn btn--primary" type="button" id="btnGenSummary">
+                    Generate
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid-cards" id="summaryCards"></div>
+          </section>
+
+          <!-- MEETINGS -->
+          <section class="tab-panel" id="tab-meetings">
+            <div class="panel-header">
+              <div>
+                <h2>Meetings</h2>
+                <p class="muted">
+                  Track upcoming and recent meetings, add notes, and optionally
+                  ignore meetings that aren’t relevant to the household record.
+                </p>
+              </div>
+            </div>
+
+            <div class="subtabs" role="tablist" aria-label="Meetings subtabs">
+              <button
+                class="subtab is-active"
+                data-subtab="upcoming"
+                type="button"
+              >
+                Upcoming
+              </button>
+              <button class="subtab" data-subtab="recent" type="button">
+                Recent
+              </button>
+              <button class="subtab" data-subtab="ignored" type="button">
+                Ignored
+              </button>
+            </div>
+
+            <div class="list" id="meetingsList"></div>
+          </section>
+
+          <!-- EMAILS -->
+          <section class="tab-panel" id="tab-emails">
+            <div class="panel-header">
+              <div>
+                <h2>Emails</h2>
+                <p class="muted">
+                  Household-centric inbox: search, filter, then review the full
+                  thread and reply from one place.
+                </p>
+              </div>
+            </div>
+
+            <div class="email-shell" aria-label="Household inbox">
+              <aside class="email-list" aria-label="Email list">
+                <div class="email-controls">
+                  <label class="field field--inline">
+                    <span class="field__label">Search</span>
+                    <input
+                      class="input"
+                      id="emailSearch"
+                      type="search"
+                      placeholder="Subject, sender, keyword…"
+                    />
+                  </label>
+                  <div class="filter-row">
+                    <label class="chip-toggle">
+                      <input id="filterUnread" type="checkbox" />
+                      <span>Unread</span>
+                    </label>
+                    <label class="chip-toggle">
+                      <input id="filterActionNeeded" type="checkbox" />
+                      <span>Action needed</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="email-items" id="emailItems"></div>
+              </aside>
+
+              <section class="thread" aria-label="Email thread">
+                <div class="thread__header">
+                  <div>
+                    <div class="thread__title" id="threadSubject">Select an email</div>
+                    <div class="muted small" id="threadMeta">—</div>
+                  </div>
+                  <div class="thread__actions">
+                    <button class="btn btn--ghost" type="button" id="btnMarkRead">
+                      Mark read
+                    </button>
+                    <button class="btn btn--outline" type="button" id="btnLinkToTask">
+                      Link to task…
+                    </button>
+                  </div>
+                </div>
+
+                <div class="thread__body" id="threadBody">
+                  <div class="empty">
+                    <div class="empty__title">No email selected</div>
+                    <div class="empty__text">
+                      Pick a thread on the left to review context and respond.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="composer" id="replyComposer" hidden>
+                  <div class="composer__title">Reply</div>
+                  <label class="field">
+                    <span class="field__label">Message</span>
+                    <textarea
+                      class="textarea"
+                      id="replyBody"
+                      rows="4"
+                      placeholder="Write a reply…"
+                    ></textarea>
+                  </label>
+                  <div class="row row--between">
+                    <div class="muted small">
+                      Tip: you can paste notes from meetings/tasks.
+                    </div>
+                    <div class="row">
+                      <button class="btn btn--ghost" type="button" id="btnDiscardReply">
+                        Discard
+                      </button>
+                      <button class="btn btn--primary" type="button" id="btnSendReply">
+                        Send
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <!-- TASKS -->
+          <section class="tab-panel" id="tab-tasks">
+            <div class="panel-header">
+              <div>
+                <h2>Tasks</h2>
+                <p class="muted">
+                  Table view with household-scoped tasks. Filter by priority,
+                  assignee, due date range, and tags.
+                </p>
+              </div>
+            </div>
+
+            <div class="segmented" role="tablist" aria-label="Task views">
+              <button class="seg is-active" data-taskview="todo" type="button">
+                To Do
+              </button>
+              <button class="seg" data-taskview="overdue" type="button">
+                Overdue
+              </button>
+              <button class="seg" data-taskview="completed" type="button">
+                Completed
+              </button>
+              <button class="seg" data-taskview="all" type="button">All</button>
+            </div>
+
+            <div class="filters">
+              <label class="field field--inline">
+                <span class="field__label">Priority</span>
+                <select class="select" id="taskFilterPriority">
+                  <option value="">All</option>
+                  <option value="High">High</option>
+                  <option value="Medium">Medium</option>
+                  <option value="Low">Low</option>
+                </select>
+              </label>
+              <label class="field field--inline">
+                <span class="field__label">Assignee</span>
+                <select class="select" id="taskFilterAssignee">
+                  <option value="">All</option>
+                </select>
+              </label>
+              <label class="field field--inline">
+                <span class="field__label">Due range</span>
+                <input class="input" id="taskDueFrom" type="date" />
+              </label>
+              <label class="field field--inline">
+                <span class="field__label">to</span>
+                <input class="input" id="taskDueTo" type="date" />
+              </label>
+              <label class="field field--inline">
+                <span class="field__label">Tags</span>
+                <input
+                  class="input"
+                  id="taskFilterTags"
+                  type="text"
+                  placeholder="e.g., tax, onboarding"
+                />
+              </label>
+              <button class="btn btn--ghost" type="button" id="btnClearTaskFilters">
+                Clear
+              </button>
+            </div>
+
+            <div class="table-wrap" role="region" aria-label="Tasks table">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Title</th>
+                    <th>Due date</th>
+                    <th>Status</th>
+                    <th>Priority</th>
+                    <th>Assignee</th>
+                    <th>Related entity</th>
+                    <th>Source</th>
+                  </tr>
+                </thead>
+                <tbody id="tasksTbody"></tbody>
+              </table>
+            </div>
+            <div class="muted small" id="tasksCount"></div>
+          </section>
+
+          <!-- NOTES -->
+          <section class="tab-panel" id="tab-notes">
+            <div class="panel-header">
+              <div>
+                <h2>Notes</h2>
+                <p class="muted">
+                  Capture notes and link them to emails, meetings, and tasks.
+                  Search is household-wide and tag-friendly.
+                </p>
+              </div>
+            </div>
+
+            <div class="notes-shell">
+              <div class="card">
+                <div class="card__header">
+                  <div class="card__title">Add note</div>
+                  <div class="card__meta muted">
+                    Notes can be linked to tasks/emails/meetings for traceability.
+                  </div>
+                </div>
+                <div class="card__body">
+                  <label class="field">
+                    <span class="field__label">Note</span>
+                    <textarea
+                      class="textarea"
+                      id="newNoteBody"
+                      rows="4"
+                      placeholder="Write a note (e.g., tax-loss harvesting interest; updated beneficiary details)…"
+                    ></textarea>
+                  </label>
+                  <div class="row">
+                    <label class="field field--inline grow">
+                      <span class="field__label">Tags</span>
+                      <input
+                        class="input"
+                        id="newNoteTags"
+                        type="text"
+                        placeholder="comma-separated"
+                      />
+                    </label>
+                    <button class="btn btn--primary" type="button" id="btnAddNote">
+                      Add note
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row row--between">
+                <label class="field field--inline grow">
+                  <span class="field__label">Search notes</span>
+                  <input
+                    class="input"
+                    id="noteSearch"
+                    type="search"
+                    placeholder="Keyword, tag, author…"
+                  />
+                </label>
+                <div class="muted small" id="notesCount"></div>
+              </div>
+
+              <div class="list" id="notesList"></div>
+            </div>
+          </section>
+
+          <!-- LOOP -->
+          <section class="tab-panel" id="tab-loop">
+            <div class="panel-header">
+              <div>
+                <h2>Loop</h2>
+                <p class="muted">
+                  Proactive suggestions and rules. AI actions are transparent,
+                  reversible, and require approval for outbound drafts.
+                </p>
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="stack">
+                <div class="card">
+                  <div class="card__header">
+                    <div class="card__title">Prompt</div>
+                    <div class="card__meta muted">
+                      Ask Loop to find proactive opportunities and prepare
+                      advisor-ready actions.
+                    </div>
+                  </div>
+                  <div class="card__body">
+                    <label class="field">
+                      <span class="field__label">Loop prompt</span>
+                      <textarea
+                        class="textarea"
+                        id="loopPrompt"
+                        rows="4"
+                        placeholder="Review household activity and propose 3–5 proactive actions. Include rationale, urgency, confidence, and what source signals you used."
+                      ></textarea>
+                    </label>
+                    <div class="row row--between">
+                      <div class="muted small" id="loopCoverage">Coverage: —</div>
+                      <button class="btn btn--primary" type="button" id="btnGenLoop">
+                        Generate Suggestions
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <div class="card__header">
+                    <div class="card__title">Instruction Builder</div>
+                    <div class="card__meta muted">
+                      Create proactive rules: time-based, condition-based, or
+                      event-based.
+                    </div>
+                  </div>
+                  <div class="card__body">
+                    <div class="row">
+                      <label class="field field--inline grow">
+                        <span class="field__label">Rule type</span>
+                        <select class="select" id="ruleType">
+                          <option value="time">Time-based</option>
+                          <option value="condition">Condition-based</option>
+                          <option value="event">Event-based</option>
+                        </select>
+                      </label>
+                      <label class="field field--inline grow">
+                        <span class="field__label">Action</span>
+                        <select class="select" id="ruleAction">
+                          <option value="reminder">Reminder / alert</option>
+                          <option value="task">Create task</option>
+                          <option value="meeting">Create meeting proposal</option>
+                          <option value="draftEmail">Draft email (approval)</option>
+                        </select>
+                      </label>
+                    </div>
+
+                    <div class="rule-fields" id="ruleFields"></div>
+
+                    <div class="row row--between">
+                      <div class="muted small">
+                        Rules are logged and can be disabled anytime.
+                      </div>
+                      <button class="btn btn--outline" type="button" id="btnCreateRule">
+                        Create instruction
+                      </button>
+                    </div>
+
+                    <div class="list list--compact" id="rulesList"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stack">
+                <div class="card">
+                  <div class="card__header">
+                    <div class="card__title">Suggestions</div>
+                    <div class="card__meta muted">
+                      Snooze or dismiss suggestions; accepted actions are
+                      recorded in the audit log.
+                    </div>
+                  </div>
+                  <div class="card__body">
+                    <div class="list" id="loopSuggestions"></div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <div class="card__header">
+                    <div class="card__title">Audit log</div>
+                    <div class="card__meta muted">
+                      Traceability for AI-assisted actions (who, what, when).
+                    </div>
+                  </div>
+                  <div class="card__body">
+                    <div class="list list--compact" id="auditLog"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <aside class="timeline-pane" id="timelinePane" aria-label="Activity timeline">
+          <div class="timeline-header">
+            <div>
+              <div class="timeline-title">Activity Timeline</div>
+              <div class="muted small">
+                Chronological feed of emails, meetings, notes, tasks, and Loop actions.
+              </div>
+            </div>
+            <button class="btn btn--ghost" type="button" id="btnCloseTimeline">
+              Close
+            </button>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </aside>
+      </div>
+    </main>
+
+    <dialog class="modal" id="modalEmailApproval" aria-label="Draft email approval">
+      <form method="dialog" class="modal__panel">
+        <div class="modal__header">
+          <div>
+            <div class="modal__title">Draft email (approval required)</div>
+            <div class="muted small">
+              Review and edit before sending. Nothing is sent until you approve.
+            </div>
+          </div>
+          <button class="btn btn--ghost" value="cancel" type="submit">Close</button>
+        </div>
+        <div class="modal__body">
+          <label class="field">
+            <span class="field__label">Subject</span>
+            <input class="input" id="draftSubject" type="text" />
+          </label>
+          <label class="field">
+            <span class="field__label">Body</span>
+            <textarea class="textarea" id="draftBody" rows="8"></textarea>
+          </label>
+          <div class="callout">
+            <div class="callout__title">Why this suggestion</div>
+            <div class="callout__text" id="draftRationale">—</div>
+          </div>
+        </div>
+        <div class="modal__footer">
+          <button class="btn btn--ghost" value="cancel" type="submit">
+            Cancel
+          </button>
+          <button class="btn btn--primary" value="approve" type="submit" id="btnApproveDraft">
+            Approve &amp; send
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
